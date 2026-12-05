@@ -108,3 +108,10 @@ However, NoSQL is not always better than SQL. Relational databases are still sui
 NoSQL databases provide different solutions for modern application performance and scalability challenges. MongoDB is suitable for flexible document storage, Cassandra for large-scale distributed workloads, Redis for fast caching, DynamoDB for managed cloud applications, and Neo4j for relationship-based data.
 
 Based on the project requirements, the development team should select the appropriate database after evaluating data structure, workload, consistency, cost, and scalability. In some projects, combining SQL and NoSQL databases can provide an effective solution.
+
+## 7. References
+
+1. https://dl.acm.org/doi/10.1145/1978915.1978919
+2. https://martinfowler.com/books/nosql.html
+3. https://www.mongodb.com/docs/
+4. https://cassandra.apache.org/doc/latest/
