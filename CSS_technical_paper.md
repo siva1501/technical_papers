@@ -119,23 +119,22 @@ CSS classes are commonly grouped into two categories:
 
 Structural classes help organize webpage elements and define how they
 are arranged.
-
-  Class name          Purpose
-  ------------------- ---------------------------------------------------
-  `.container`        Wraps and organizes page content.
-  `.wrapper`          Groups multiple elements together.
-  `.header`           Defines the header section.
-  `.navbar`           Defines the navigation area.
-  `.main`             Represents the main content area.
-  `.section`          Divides content into sections.
-  `.article`          Represents independent or self-contained content.
-  `.sidebar`          Defines supplementary side content.
-  `.footer`           Defines the footer section.
-  `.row`              Commonly groups elements in a horizontal row.
-  `.column`           Commonly groups elements in a column.
-  `.grid`             Identifies an element used for a grid layout.
-  `.flex-container`   Identifies an element used for a Flexbox layout.
-  `.card`             Groups related content into a card.
+| Class Name | Purpose |
+|---|---|
+| `.container` | Wraps and organizes page content. |
+| `.wrapper` | Groups multiple elements together. |
+| `.header` | Defines the header section. |
+| `.navbar` | Defines the navigation area. |
+| `.main` | Represents the main content area. |
+| `.section` | Divides content into sections. |
+| `.article` | Represents independent or self-contained content. |
+| `.sidebar` | Defines supplementary side content. |
+| `.footer` | Defines the footer section. |
+| `.row` | Commonly groups elements in a horizontal row. |
+| `.column` | Commonly groups elements in a column. |
+| `.grid` | Identifies an element used for a grid layout. |
+| `.flex-container` | Identifies an element used for a Flexbox layout. |
+| `.card` | Groups related content into a card. |
 
 ### Example: Structural Classes
 
@@ -164,24 +163,23 @@ are arranged.
 
 Styling classes control the appearance of elements, including colors,
 text, spacing, borders, and backgrounds.
-
-  Class name        Purpose
-  ----------------- ------------------------------------------------------
-  `.text-center`    Aligns text to the center.
-  `.text-left`      Aligns text to the left.
-  `.text-right`     Aligns text to the right.
-  `.text-bold`      Makes text bold.
-  `.text-muted`     Makes text less prominent.
-  `.bg-primary`     Applies a primary background color.
-  `.bg-secondary`   Applies a secondary background color.
-  `.rounded`        Adds rounded corners.
-  `.border`         Adds a border.
-  `.shadow`         Adds a shadow.
-  `.p-2`            Adds padding according to the defined spacing scale.
-  `.m-2`            Adds margin according to the defined spacing scale.
-  `.d-flex`         Applies Flexbox display.
-  `.hidden`         Hides an element.
-  `.btn`            Styles an element like a button.
+| Class Name | Purpose |
+|---|---|
+| `.text-center` | Aligns text to the center. |
+| `.text-left` | Aligns text to the left. |
+| `.text-right` | Aligns text to the right. |
+| `.text-bold` | Makes text bold. |
+| `.text-muted` | Makes text less prominent. |
+| `.bg-primary` | Applies a primary background color. |
+| `.bg-secondary` | Applies a secondary background color. |
+| `.rounded` | Adds rounded corners. |
+| `.border` | Adds a border. |
+| `.shadow` | Adds a shadow. |
+| `.p-2` | Adds padding according to the defined spacing scale. |
+| `.m-2` | Adds margin according to the defined spacing scale. |
+| `.d-flex` | Applies Flexbox display. |
+| `.hidden` | Hides an element. |
+| `.btn` | Styles an element like a button. |
 
 ### Example: Styling Classes
 
@@ -238,21 +236,12 @@ text, spacing, borders, and backgrounds.
 
 ## 3. Difference Between Structural and Styling Classes
 
-  -----------------------------------------------------------------------
-  Structural classes                  Styling classes
-  ----------------------------------- -----------------------------------
-  Organize webpage content and        Control visual appearance.
-  layout.                             
-
-  Focus on layout and positioning.    Focus on colors, fonts, borders,
-                                      and spacing.
-
-  Example: `.container`               Example: `.text-center`
-
-  Example: `.header`                  Example: `.bg-primary`
-
-  Example: `.sidebar`                 Example: `.shadow`
-  -----------------------------------------------------------------------
+  | Structural Classes | Styling Classes |
+|---|---|
+| Organize webpage content and layout. | Control visual appearance. |
+| Focus on layout and positioning. | Focus on colors, fonts, borders, and spacing. |
+| Example: `.container` | Example: `.text-center` |
+| Example: `.header` | Example: `.bg-primary` |
 
 ## 4. Key Takeaway
 
