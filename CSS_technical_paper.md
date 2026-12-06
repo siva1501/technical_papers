@@ -103,7 +103,7 @@ Selects elements with a class. Can be reused on many elements.
 .highlight { background-color: yellow; }
 ```
 
-# Common CSS Structural Classes and Styling Classes
+## Common CSS Structural Classes and Styling Classes
 
 CSS classes are commonly grouped into two categories:
 
