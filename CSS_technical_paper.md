@@ -91,7 +91,7 @@ Selects all elements of a given tag.
 p { color: gray; }
 ```
 
-### Class selector (.)
+# Class selector (.)
 
 Selects elements with a class. Can be reused on many elements.
 
