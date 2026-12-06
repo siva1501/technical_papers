@@ -103,6 +103,166 @@ Selects elements with a class. Can be reused on many elements.
 .highlight { background-color: yellow; }
 ```
 
+# Common CSS Structural Classes and Styling Classes
+
+CSS classes are commonly grouped into two categories:
+
+1.  **Structural classes** -- Organize webpage content and define
+    layout.
+2.  **Styling classes** -- Control the visual appearance of webpage
+    elements.
+
+> These are common naming conventions, not built-in CSS classes. You
+> define them yourself in your stylesheet.
+
+## 1. Common CSS Structural Classes
+
+Structural classes help organize webpage elements and define how they
+are arranged.
+
+  Class name          Purpose
+  ------------------- ---------------------------------------------------
+  `.container`        Wraps and organizes page content.
+  `.wrapper`          Groups multiple elements together.
+  `.header`           Defines the header section.
+  `.navbar`           Defines the navigation area.
+  `.main`             Represents the main content area.
+  `.section`          Divides content into sections.
+  `.article`          Represents independent or self-contained content.
+  `.sidebar`          Defines supplementary side content.
+  `.footer`           Defines the footer section.
+  `.row`              Commonly groups elements in a horizontal row.
+  `.column`           Commonly groups elements in a column.
+  `.grid`             Identifies an element used for a grid layout.
+  `.flex-container`   Identifies an element used for a Flexbox layout.
+  `.card`             Groups related content into a card.
+
+### Example: Structural Classes
+
+``` html
+<div class="container">
+    <header class="header">
+        <nav class="navbar">
+            Home | About | Contact
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="section">
+            <h1>Welcome</h1>
+            <p>This is the main content.</p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        Copyright 2026
+    </footer>
+</div>
+```
+
+## 2. Common CSS Styling Classes
+
+Styling classes control the appearance of elements, including colors,
+text, spacing, borders, and backgrounds.
+
+  Class name        Purpose
+  ----------------- ------------------------------------------------------
+  `.text-center`    Aligns text to the center.
+  `.text-left`      Aligns text to the left.
+  `.text-right`     Aligns text to the right.
+  `.text-bold`      Makes text bold.
+  `.text-muted`     Makes text less prominent.
+  `.bg-primary`     Applies a primary background color.
+  `.bg-secondary`   Applies a secondary background color.
+  `.rounded`        Adds rounded corners.
+  `.border`         Adds a border.
+  `.shadow`         Adds a shadow.
+  `.p-2`            Adds padding according to the defined spacing scale.
+  `.m-2`            Adds margin according to the defined spacing scale.
+  `.d-flex`         Applies Flexbox display.
+  `.hidden`         Hides an element.
+  `.btn`            Styles an element like a button.
+
+### Example: Styling Classes
+
+``` html
+<div class="container">
+    <div class="card">
+        <h1 class="text-center text-bold">
+            Welcome
+        </h1>
+
+        <p class="text-muted">
+            Learn CSS styling.
+        </p>
+
+        <button class="btn">
+            Get Started
+        </button>
+    </div>
+</div>
+```
+
+``` css
+.container {
+    width: 80%;
+    margin: auto;
+}
+
+.card {
+    padding: 20px;
+    border: 1px solid gray;
+    border-radius: 10px;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-bold {
+    font-weight: bold;
+}
+
+.text-muted {
+    color: gray;
+}
+
+.btn {
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}
+```
+
+## 3. Difference Between Structural and Styling Classes
+
+  -----------------------------------------------------------------------
+  Structural classes                  Styling classes
+  ----------------------------------- -----------------------------------
+  Organize webpage content and        Control visual appearance.
+  layout.                             
+
+  Focus on layout and positioning.    Focus on colors, fonts, borders,
+                                      and spacing.
+
+  Example: `.container`               Example: `.text-center`
+
+  Example: `.header`                  Example: `.bg-primary`
+
+  Example: `.sidebar`                 Example: `.shadow`
+  -----------------------------------------------------------------------
+
+## 4. Key Takeaway
+
+-   **Structural classes:** Define where and how elements are arranged.
+-   **Styling classes:** Define how elements look.
+
+**Important:** Names such as `.container`, `.header`, and `.text-center`
+are not built-in CSS classes. They are class names chosen by developers.
+You must write the corresponding CSS rules to make them work.
+
 ### ID selector (#)
 
 Selects one unique element. An id should be used only once per page.
