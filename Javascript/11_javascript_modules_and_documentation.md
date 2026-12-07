@@ -85,6 +85,3 @@ When checking an unfamiliar method on MDN, verify three things before using it i
   - `Array.prototype.indexOf()` returns `-1` if no element matches.
   - `Array.prototype.filter()` returns an empty array `[]` if no element matches.
 - **Mutation Warning:** Look closely at the description to see if the method modifies data in place (like `.splice()` or `.sort()`) or creates a shallow copy (like `.slice()` or `.map()`).
-
-### Reference Link
-- [MDN JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
