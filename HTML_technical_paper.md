@@ -139,7 +139,7 @@ Every HTML page follows a standard skeleton.
 `<html lang="en">` tells browsers and search engines the page language. It helps screen readers pronounce words correctly.
 
 ### The `<meta charset>` tag
-`<meta charset="UTF-8">` lets the page show all characters (English, Hindi, Marathi, emojis 😀).
+`<meta charset="UTF-8">` lets the page show all characters (English, Hindi, Marathi, emojis ).
 
 ### Tree structure (how the browser sees it)
 ```
@@ -1821,4 +1821,11 @@ HTML gives the structure, CSS the style, and JavaScript the behaviour.
 | Page regions | `<header> <nav> <main> <section> <footer>` |
 | Video / audio | `<video controls>` / `<audio controls>` |
 
-**Happy coding!** 🚀
+# References
+
+1. **WHATWG — HTML Living Standard (Official Specification):** https://html.spec.whatwg.org/multipage/
+2. **MDN Web Docs — HTML: HyperText Markup Language:** https://developer.mozilla.org/en-US/docs/Web/HTML
+3. **MDN Web Docs — HTML Elements Reference (Structure, Text, Lists, Tables, Multimedia):** https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements
+4. **MDN Web Docs — Web Forms (Working with User Data):** https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms
+5. **W3C — WAI-ARIA Overview (Web Accessibility & Semantic HTML):** https://www.w3.org/WAI/standards-guidelines/aria/
+6. **Google Search Central — SEO Starter Guide:** https://developers.google.com/search/docs/fundamentals/seo-starter-guide

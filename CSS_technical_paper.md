@@ -1233,3 +1233,13 @@ Skills used: Grid layout with grid-template-areas, Flexbox, sticky sidebar, medi
 5. Learn in order. Do not skip the Box Model; Flexbox and Grid depend on it.
 6. Play games to learn layouts: Flexbox Froggy (flexboxfroggy.com) and Grid Garden (cssgridgarden.com).
 7. Reference documentation: MDN Web Docs (developer.mozilla.org/en-US/docs/Web/CSS).
+
+
+# References
+
+1. **MDN Web Docs — CSS: Cascading Style Sheets:** https://developer.mozilla.org/en-US/docs/Web/CSS
+2. **MDN Web Docs — CSS Box Model:** https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Box_model
+3. **W3C — CSS Flexible Box Layout Module Level 1 (Flexbox):** https://www.w3.org/TR/css-flexbox-1/
+4. **W3C — CSS Grid Layout Module Level 2:** https://www.w3.org/TR/css-grid-2/
+5. **W3C — Media Queries Level 4 (Responsive Design):** https://www.w3.org/TR/mediaqueries-4/
+6. **W3C — CSS Cascading and Inheritance Level 4 (Specificity & Cascade):** https://www.w3.org/TR/css-cascade-4/

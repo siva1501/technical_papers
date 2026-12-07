@@ -1772,3 +1772,13 @@ tables and check the output.
 24. Explain the difference between 2NF and 3NF with examples.
 25. Use `EXPLAIN` to inspect a query and discuss whether an index may
     help.
+
+
+# References
+
+1. **PostgreSQL Global Development Group — PostgreSQL Official Documentation (SQL Syntax, CTEs, Window Functions & Query Planning):** https://www.postgresql.org/docs/current/sql.html
+2. **Oracle Corporation — MySQL Reference Manual (SQL Statements, Joins & Optimization):** https://dev.mysql.com/doc/refman/8.4/en/sql-statements.html
+3. **ISO/IEC 9075 — Information technology — Database languages — SQL (Official Standard):** https://www.iso.org/standard/76583.html
+4. **Codd, E. F. (1970) — A Relational Model of Data for Large Shared Data Banks (Communications of the ACM):** https://dl.acm.org/doi/10.1145/362384.362685
+5. **PostgreSQL Global Development Group — Transaction Isolation & Concurrency Control (ACID):** https://www.postgresql.org/docs/current/transaction-iso.html
+6. **Use The Index, Luke — A Guide to Database Performance for Developers (Indexing & Execution Plans):** https://use-the-index-luke.com/
