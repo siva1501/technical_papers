@@ -56,9 +56,3 @@ asynchronous_javascript/
 * `Promise.allSettled()` (Wait for all outcomes without short-circuiting)
 * `Promise.any()` (First fulfilled Promise wins)
 * `Promise.race()` (First settled Promise wins or loses)
-
-## How to Use This Guide
-
-1. **Start from `01` and read sequentially through `06`**—each paper builds directly on the concepts introduced in the previous section.
-2. **Focus on the Human Analogies** in each section to build a strong mental model before diving into code syntax.
-3. **Run the code snippets** in your browser console or Node.js environment to observe execution order and error behavior firsthand.
