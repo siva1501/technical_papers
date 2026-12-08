@@ -206,3 +206,95 @@ const users = [
 
 console.table(users);
 ```
+## Strict Equality (`===`) vs Loose Equality (`==`)
+
+JavaScript provides two equality operators to compare values:
+
+* **`===` (Strict Equality):** Compares both the **value** and the **data type** without converting types. Always prefer `===` to avoid unexpected bugs.
+* **`==` (Loose Equality):** Converts operands to a matching type (type coercion) before comparing values.
+
+```javascript
+console.log(5 === "5");      // false (number vs string)
+console.log(5 == "5");       // true (string "5" is converted to number 5)
+
+console.log(0 === false);    // false
+console.log(0 == false);     // true
+
+console.log(null === undefined); // false
+console.log(null == undefined);  // true
+```
+
+---
+
+## `null` vs `undefined`
+
+Both represent the absence of a value, but they are used differently:
+
+* **`undefined`:** Automatically assigned by JavaScript when a variable is declared without a value, a function has no `return` statement, or an object property does not exist.
+* **`null`:** Intentionally assigned by the developer to represent an empty or unknown value.
+
+```javascript
+let playerTeam;
+console.log(playerTeam); // undefined (not assigned yet)
+
+let selectedCaptain = null;
+console.log(selectedCaptain); // null (intentionally empty)
+
+console.log(typeof undefined); // "undefined"
+console.log(typeof null);      // "object" (a well-known legacy quirk in JavaScript)
+```
+
+---
+
+## Why `value === undefined` Is Better Than `!value`
+
+Using `!value` checks whether a value is **falsy** (`false`, `0`, `""`, `null`, `undefined`, `NaN`). If `0` or an empty string `""` is a valid input, `!value` will accidentally treat it as missing.
+
+```javascript
+function printRuns(runs) {
+  // Buggy check: treats 0 runs as missing!
+  if (!runs) {
+    console.log("No runs recorded");
+    return;
+  }
+  console.log(`Runs scored: ${runs}`);
+}
+
+printRuns(0); // Prints "No runs recorded" (Bug!)
+
+function printRunsSafely(runs) {
+  // Accurate check: only triggers when runs is actually undefined
+  if (runs === undefined) {
+    console.log("No runs recorded");
+    return;
+  }
+  console.log(`Runs scored: ${runs}`);
+}
+
+printRunsSafely(0); // Prints "Runs scored: 0"
+```
+
+---
+
+## Console Methods
+
+The built-in `console` object provides several methods for logging and debugging different kinds of output:
+
+* **`console.log()`:** Prints general messages and variable values.
+* **`console.info()`:** Prints informational messages.
+* **`console.warn()`:** Prints warning messages (highlighted in yellow in browser DevTools).
+* **`console.error()`:** Prints error messages to `stderr` (highlighted in red with a stack trace).
+* **`console.table()`:** Displays arrays or objects in a clean, readable table format.
+
+```javascript
+const squad = [
+  { name: "Virat", role: "Batsman" },
+  { name: "Bumrah", role: "Bowler" }
+];
+
+console.log("Match initialized");
+console.info("Overs per innings: 20");
+console.warn("Rain forecast in 30 minutes");
+console.error("Failed to fetch live scorecard");
+console.table(squad);
+```

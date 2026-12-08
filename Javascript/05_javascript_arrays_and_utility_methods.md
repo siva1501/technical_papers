@@ -296,3 +296,55 @@ Choosing the right method signals your exact intent to anyone reading your code:
 2. **Use `filter()` when:** You want to **select a subset** of elements based on a condition, resulting in a new array that is **shorter or equal in length**.
 3. **Use `reduce()` when:** You want to **derive a single combined value** (a sum, count, grouped object, etc.) from all elements in the array.
 4. **Use `forEach()` when:** You **do not want a new array** returned, and you are simply performing an external action (side effect) for each item—such as logging, sending analytics, or mutating DOM nodes.
+
+## When to Use `forEach()` vs `map()`, `filter()`, and `reduce()`
+
+Choosing the right array method makes your intent immediately clear:
+
+* **Use `.forEach()`** only when you want to perform a **side effect** for each item (such as printing to the console or saving to a database) and do **not** need a new array back.
+* **Use `.map()`** when you want to **transform** every element into a new array of the exact same length.
+* **Use `.filter()`** when you want to **select** a subset of elements that pass a condition.
+* **Use `.reduce()`** when you want to **combine** all elements into a single value (like a sum, average, or summary object).
+
+```javascript
+const matchScores = [15, 42, 8, 67, 30];
+
+// forEach: side effect only (returns undefined)
+matchScores.forEach((score) => {
+  console.log(`Recorded score: ${score}`);
+});
+
+// filter: select scores above 25 -> [42, 67, 30]
+const goodScores = matchScores.filter((score) => score > 25);
+
+// map: double each score -> [30, 84, 16, 134, 60]
+const doubledScores = matchScores.map((score) => score * 2);
+
+// reduce: sum all scores -> 162
+const totalRuns = matchScores.reduce((total, score) => total + score, 0);
+```
+
+---
+
+## Array Methods Chaining
+
+Because methods like `.filter()`, `.map()`, and `.sort()` return a new array, you can chain them together back-to-back to build clean data-processing pipelines without creating temporary variables.
+
+```javascript
+const players = [
+  { name: "Virat", runs: 82, isOut: false },
+  { name: "Rohit", runs: 45, isOut: true },
+  { name: "Hardik", runs: 34, isOut: false },
+  { name: "Gill", runs: 12, isOut: true }
+];
+
+// Find not-out batters, format their summary strings, and join them
+const notOutSummaries = players
+  .filter((player) => !player.isOut)
+  .map((player) => `${player.name} (${player.runs}*)`)
+  .join(", ");
+
+console.log(notOutSummaries); // "Virat (82*), Hardik (34*)"
+```
+
+*Tip: Always make sure every method in the chain returns an array before calling another array method on it (for example, `.reduce()` or `.join()` must come at the end since they return a single value or string).*
