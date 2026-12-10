@@ -332,5 +332,3 @@ const trackIndiaScore = createScoreTracker("India");
 trackIndiaScore(4); // "India total: 4"
 trackIndiaScore(6); // "India total: 10"
 ```
-
-Closures are commonly used to encapsulate private state and build factory functions without exposing variables to the global scope.
