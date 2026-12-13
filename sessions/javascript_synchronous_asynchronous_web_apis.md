@@ -371,27 +371,7 @@ Siva
 
 The Web Storage API allows data to be stored in the browser.
 
-### JavaScript vs Browser APIs
 
-| JavaScript | Browser APIs |
-|---|---|
-| JavaScript is a programming language. | Browser APIs are features provided by the browser. |
-| Provides variables, functions, loops, objects, and other language features. | Provides features such as DOM, timers, Fetch, and storage. |
-| Defines the programming logic. | Gives JavaScript access to browser capabilities. |
-
-**Example:**
-
-```javascript
-setTimeout(() => {
-    console.log("Hello");
-}, 2000);
-```
-
-- JavaScript provides the callback function.
-- The browser provides the timer functionality.
-- The callback is scheduled to execute later.
-
-**Important:** Not every Browser API is asynchronous. For example, DOM operations such as `document.querySelector()` are generally synchronous, while APIs such as Fetch are asynchronous.
 
 ---
 
