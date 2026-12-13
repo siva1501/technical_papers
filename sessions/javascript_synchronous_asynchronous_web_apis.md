@@ -258,10 +258,6 @@ Data received
 End
 ```
 
-**Important keywords:**
-
-- `async`: Declares an async function. An async function always returns a Promise.
-- `await`: Pauses the execution of the surrounding async function until the awaited Promise settles. If fulfilled, the expression evaluates to its result; if rejected, the error is thrown.
 
 **Important:** `await` does not pause the entire JavaScript program. Other code can continue running.
 
