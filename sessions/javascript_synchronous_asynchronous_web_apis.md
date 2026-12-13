@@ -1,4 +1,4 @@
-# JavaScript – Asynchronous Programming and Browser APIs
+# JavaScript – Synchronous and  Asynchronous Programming and Browser APIs
 
 ## 1. Difference Between Synchronous and Asynchronous Code
 
