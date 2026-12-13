@@ -235,6 +235,21 @@ async function displayData() {
 displayData();
 ```
 
+## Explanation
+
+### getData() function
+- Creates a Promise.
+- `setTimeout()` waits approximately 2 seconds.
+- `resolve()` indicates success.
+- Returns `"Data received"`.
+
+### displayData() function
+- `async` makes this an asynchronous function.
+- `console.log("Start")` prints Start.
+- `await getData()` waits for the Promise to resolve.
+- The result is stored in `result`.
+- Prints the result and End.
+
 **Output:**
 
 ```text
