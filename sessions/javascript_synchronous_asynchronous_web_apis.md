@@ -257,7 +257,8 @@ Start
 Data received
 End
 ```
-
+**Async:** Declares an async function that returns a Promise.
+**Await:** Waits for a Promise to settle inside an async function.
 
 **Important:** `await` does not pause the entire JavaScript program. Other code can continue running.
 
