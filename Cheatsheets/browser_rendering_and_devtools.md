@@ -950,3 +950,27 @@ performance and responsive layouts.
 > **Learning tip:** First understand the concepts, then practise each
 > DevTools feature in Chrome. Focus especially on Elements, Console,
 > Sources, and Network while working on your DOM projects.
+
+
+# Learning References
+
+## 1. DOM – Document Object Model
+https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction
+
+## 2. JavaScript DOM Crash Course
+https://www.youtube.com/watch?v=0ik6X4DJKCc
+
+## 3. Browser Rendering
+https://blog.logrocket.com/how-browser-rendering-works-behind-the-scenes-6782b0e8fb10/
+
+## 4. Chrome Developer Tools
+https://developer.chrome.com/docs/devtools/
+
+## 5. Browser APIs – Web Storage
+https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API
+
+## 6. Bootstrap CSS Framework
+https://getbootstrap.com/docs/
+
+## 7. Postman – API Testing
+https://learning.postman.com/docs/introduction/overview/
