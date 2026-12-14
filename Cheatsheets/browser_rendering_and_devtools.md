@@ -952,7 +952,7 @@ performance and responsive layouts.
 > Sources, and Network while working on your DOM projects.
 
 
-# Learning References
+# References
 
 ## 1. DOM – Document Object Model
 https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction

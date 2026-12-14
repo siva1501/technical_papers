@@ -772,7 +772,7 @@ Imagine you are building a Todo application.
 9. Learn HTTP methods and API fundamentals.
 10. Practice GET, POST, PUT, PATCH, and DELETE requests in Postman.\
 
-# Important Learning References
+# References
 
 ## 1. DOM (Document Object Model)
 https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction
