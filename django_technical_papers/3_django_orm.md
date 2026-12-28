@@ -265,11 +265,6 @@ If any step raises an error, all changes are cancelled.
 
 ---
 
-## Conclusion
-
-Django ORM makes database work simple.
-It supports queries, summaries, migrations and safe transactions.
-
 ## References
 
 - https://docs.djangoproject.com/en/stable/topics/db/queries/
